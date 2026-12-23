@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Merry Christmas, my baby</title>
+<meta name="claude:search" content="A Christmas greeting page with falling snow and a tree hung with ornaments. Tapping each ornament reveals a sweet message.">
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="christmas.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<main>
+  <div class="lights" aria-hidden="true"></div>
+  <h1>Merry Christmas, my baby</h1>
+  <div id="song">
+  </div>
+  <p>I hung some messages on our tree. Tap each ornament.</p>
+  <div id="tree">
+    <span class="glow" aria-hidden="true"></span>
+    <span class="star" aria-hidden="true">★</span>
+    <span class="presents" aria-hidden="true"><span>🎁</span><span>🎁</span></span>
+  </div>
+  <p id="note" aria-live="polite">Your first message is waiting.</p>
+  <p id="count">0 of 6 opened</p>
+  <h2>A letter for you</h2>
+  <details id="letter">
+    <summary>💌 Tap to open</summary>
+    <p>My baby,</p>
+    <p>This Christmas, I want you to know how much joy you bring me. I love your smile, your laugh and every little moment with you.</p>
+    <p>I am so glad you are mine to love. Merry Christmas. ♥</p>
+  </details>
+  <h2>Christmas Day surprise</h2>
+  <button class="btn" id="secret">🎉 Open your surprise</button>
+  <p id="secretText" aria-live="polite"></p>
+  <h2>Reasons I love you</h2>
+  <button id="jar" aria-label="Take a reason from the jar"><span aria-hidden="true">💗💖💕<br>💕💗💖<br>💖💕💗</span></button>
+  <p id="reason" aria-live="polite">Tap the jar.</p>
+  <button class="btn" id="gift">🎁 Open your gift</button>
+  <p id="surprise" aria-live="polite"></p>
+  <p>One more thing for you, my love.</p>
+  <button id="envelope" aria-label="Open your letter" onclick="document.getElementById('ldr').showModal()"><span class="flap"></span><span class="seal">♥</span></button>
+</main>
+<dialog id="ldr" aria-label="A letter for you">
+  <p>My love,</p>
+  <p>Thank you for allowing me to love you. It is one of the sweetest gifts I have ever been given.</p>
+  <p>I know being far from each other is not easy, and I wish I could hold you this Christmas. The distance has not changed how I feel. You are still the one I think of every day.</p>
+  <p>I promise you, I will see you as soon as I can. Until then, keep my heart with you.</p>
+  <p>Merry Christmas. I love you. ♥</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<dialog id="bouquet" aria-label="A bouquet for you">
+  <div class="flowers" aria-hidden="true">💐</div>
+  <p>A bouquet for you, my baby</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<script src="christmas.js"></script>
+</body>
+</html>

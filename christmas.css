@@ -1,0 +1,80 @@
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light}
+body{margin:0;background:#ffd6e5;color:#6b1239;font:1.05rem/1.6 Nunito,sans-serif;text-align:center}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+main{position:relative;max-width:30rem;margin:auto;padding:2rem 1rem}
+h1{font:700 clamp(2.2rem,9vw,3.4rem)/1.1 "Mountains of Christmas",cursive;margin:0}
+#tree{position:relative;width:18rem;height:21rem;margin:1.5rem auto}
+#tree::before{content:"";position:absolute;inset:2rem 0 2rem;background:#f06a9b;clip-path:polygon(50% 0,100% 100%,0 100%)}
+#tree::after{content:"";position:absolute;bottom:0;left:8rem;width:2rem;height:2rem;background:#7a4a2e}
+.star{position:absolute;top:0;left:0;right:0;font-size:3rem;line-height:1;color:#d99a1e;z-index:1}
+.ball{position:absolute;z-index:1;width:2.6rem;height:2.6rem;border-radius:50%;border:3px solid #fdf6e9;background:#c2185b;cursor:pointer}
+.ball:nth-of-type(even){background:#fff0b8}
+.ball:focus-visible{outline:3px solid #6b1239;outline-offset:3px}
+.ball.open{box-shadow:0 0 1.2rem 6px #ffd166}
+#note{background:#fff7fa;color:#6b1239;border-radius:1rem;padding:1.2rem;min-height:5rem;font-weight:700}
+.ball{transition:transform .3s,box-shadow .5s}
+.ball:hover{transform:scale(1.2)}
+.ball.open{transform:scale(1.15) rotate(12deg)}
+#note{transition:opacity .35s,transform .35s}
+#note.fade{opacity:0;transform:translateY(.5rem)}
+main{animation:appear 1s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(1rem)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.lights{height:1rem;background:radial-gradient(circle,#c2185b 35%,transparent 40%) 0 0/2.5rem 1rem;animation:twinkle 1.2s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.3;filter:hue-rotate(60deg)}}
+.btn{font:700 1rem Nunito,sans-serif;background:#c2185b;color:#fff;border:0;border-radius:2rem;padding:.8rem 1.6rem;cursor:pointer;box-shadow:0 .3rem 1rem #c2185b66;transition:transform .3s}
+.btn:hover{transform:scale(1.07)}
+#surprise{font:700 1.8rem/1.3 "Mountains of Christmas",cursive}
+.heart{position:fixed;pointer-events:none;color:#e91e63;font-size:1.6rem;animation:rise 1.4s ease-out forwards}
+@keyframes rise{to{transform:translate(var(--x),-9rem) scale(1.6);opacity:0}}
+#bouquet{border:0;border-radius:1.5rem;padding:1.5rem;width:min(80vw,20rem);background:#fff7fa;color:#6b1239;text-align:center;font-weight:700}
+#bouquet::backdrop{background:#6b1239aa}
+#bouquet[open]{animation:pop .7s cubic-bezier(.2,1.6,.4,1)}
+.flowers{font-size:8rem;line-height:1.2}
+@keyframes pop{from{opacity:0;transform:scale(.3) rotate(-10deg)}}
+#song iframe{display:block;width:100%;height:80px;border:0;margin-top:1rem}
+a.btn{display:inline-block;text-decoration:none}
+#tree::before,.glow{clip-path:polygon(50% 0,70% 30%,61% 30%,82% 62%,71% 62%,100% 100%,0 100%,29% 62%,18% 62%,39% 30%,30% 30%)}
+#tree::before{background:repeating-linear-gradient(160deg,transparent 0 2.8rem,#ffe08acc 2.8rem 3rem,transparent 3rem 3.4rem),linear-gradient(#ff9ac1,#d63f7a)}
+.glow{position:absolute;inset:2rem 0;background:radial-gradient(circle,#fff 0 2px,#fff6 4px,transparent 7px) 0 0/2.7rem 2.3rem,radial-gradient(circle,#ffe08a 0 2px,transparent 6px) 1.3rem 1.1rem/3.1rem 2.9rem;animation:twinkle 1s ease-in-out infinite alternate}
+.ball{background:radial-gradient(circle at 30% 30%,#fff 0 8%,#e0286f 35%,#8e0e45)}
+.ball:nth-of-type(even){background:radial-gradient(circle at 30% 30%,#fff 0 8%,#ffd86b 35%,#b8801a)}
+.star{text-shadow:0 0 .5rem #ffe08a,0 0 1.5rem #fff;animation:twinkle 1.5s ease-in-out infinite alternate}
+.presents{position:absolute;bottom:-.5rem;left:2rem;right:2rem;display:flex;justify-content:space-between;font-size:2.8rem;z-index:1}
+h2{font:700 2rem "Mountains of Christmas",cursive;margin:2rem 0 .5rem}
+#jar{position:relative;display:block;width:10rem;height:11rem;margin:1.5rem auto 0;padding:1rem 0 0;font-size:1.8rem;line-height:1.5;background:#ffffffaa;border:4px solid #c2185b;border-radius:1.5rem 1.5rem 3rem 3rem;cursor:pointer;transition:transform .3s}
+#jar::before{content:"";position:absolute;top:-1.2rem;left:1.5rem;right:1.5rem;height:1rem;background:#d99a1e;border-radius:.4rem}
+#jar:hover{transform:rotate(-4deg)}
+#reason{font-weight:700;min-height:3.5rem}
+#jar{width:11rem;height:12rem;border:3px solid #fff;border-radius:2.5rem 2.5rem 3.5rem 3.5rem;background:linear-gradient(100deg,#fff 0 6%,#ffffff33 14% 75%,#ffffffcc 84%,#ff9ac166);box-shadow:0 0 0 2px #c2185b,0 0 2rem #ff5c9d99,inset 0 -1.5rem 2rem #ff7aad66}
+#jar::before{top:-1.8rem;left:1.8rem;right:1.8rem;height:1.6rem;background:repeating-linear-gradient(90deg,#b8801a 0 .25rem,#ffe08a .5rem,#b8801a .75rem);border-radius:.6rem .6rem .2rem .2rem}
+#jar::after{content:"🎀";position:absolute;top:-1.4rem;left:0;right:0;font-size:2.8rem;line-height:1}
+#jar span{display:block;padding-top:.8rem;animation:float 2s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateY(-.5rem)}}
+#jar:hover{transform:rotate(-4deg) scale(1.05)}
+#reason{background:#fff7fa;border:2px dashed #c2185b;border-radius:1rem;padding:1rem}
+#letter{background:#fff7fa;border:3px solid #c2185b;border-radius:1rem;padding:1rem;box-shadow:0 .5rem 1.5rem #c2185b44}
+#letter summary{cursor:pointer;font-weight:700;font-size:1.3rem;list-style:none}
+#letter p{text-align:left;animation:appear 1s ease both}
+#letter p:nth-of-type(2){animation-delay:.6s}
+#letter p:nth-of-type(3){animation-delay:1.2s}
+.flowers svg{display:block;width:100%;max-height:55vh;filter:drop-shadow(0 .5rem .6rem #6b123955)}
+#envelope{font-size:5rem;background:none;border:0;cursor:pointer;animation:float 1.5s ease-in-out infinite alternate}
+#ldr{box-sizing:border-box;width:min(90vw,24rem);max-height:85vh;border:3px solid #c2185b;border-radius:1rem;padding:1.5rem;background:#fff7fa;color:#6b1239;text-align:left}
+#ldr::backdrop{background:#6b1239aa}
+#ldr[open]{animation:pop .7s cubic-bezier(.2,1.6,.4,1)}
+#ldr form{text-align:center}
+#envelope{position:relative;display:block;margin:1rem auto;width:15rem;height:10rem;padding:0;font-size:1rem;border-radius:.4rem;overflow:hidden;box-shadow:0 1rem 1.5rem #6b123955;
+background:linear-gradient(to top right,#f6c3d4 49.6%,#d993ab 50%,transparent 51%) left/50% 100% no-repeat,linear-gradient(to top left,#f6c3d4 49.6%,#d993ab 50%,transparent 51%) right/50% 100% no-repeat,#fbdce6}
+#envelope::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(#ffe6ee,#f8cddb);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.flap{position:absolute;inset:0 0 40%;background:linear-gradient(#f3b4c9,#ffdbe7);clip-path:polygon(0 0,100% 0,50% 100%);filter:brightness(.97);z-index:1}
+.seal{position:absolute;z-index:2;left:6rem;top:4.4rem;width:3rem;height:3rem;line-height:3rem;border-radius:47% 53% 50% 50%;background:radial-gradient(circle at 35% 30%,#e8456f,#8e0e35);color:#ffd5df;font-size:1.4rem;box-shadow:0 .2rem .4rem #0006,inset 0 0 0 .25rem #a8163f}
+
+/* Phones: sizes in rem scale with the screen width */
+html{font-size:clamp(14px,4.1vw,18px);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:hidden;min-height:100vh;min-height:100dvh}
+main{box-sizing:border-box;width:100%;padding-left:max(1rem,env(safe-area-inset-left));padding-right:max(1rem,env(safe-area-inset-right))}
+.btn,summary{min-height:44px;touch-action:manipulation}
+button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+#bouquet,#ldr{box-sizing:border-box;max-height:85vh;max-height:85dvh;overflow-y:auto}
+#snow{height:100dvh}
